@@ -7,6 +7,9 @@ on:
 jobs:
   build:
     runs-on: windows-latest
+    defaults:
+      run:
+        working-directory: HandVTuber_V5_source/hand_vtuber_overlay
 
     steps:
       - uses: actions/checkout@v4
@@ -29,4 +32,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: HandVTuber-Windows
-          path: dist/HandVTuber.exe
+          path: HandVTuber_V5_source/hand_vtuber_overlay/dist/HandVTuber.exe
